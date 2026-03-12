@@ -1,0 +1,16 @@
+asgiref==3.11.1
+convertdate==2.4.1
+Django==6.0.2
+django-cors-headers==4.9.0
+djangorestframework==3.16.1
+djangorestframework_simplejwt==5.5.1
+lunardate==0.2.2
+psycopg2-binary==2.9.11
+PyJWT==2.11.0
+pyluach==2.3.0
+PyMeeus==0.5.12
+pypdf==6.7.5
+python-dateutil==2.9.0.post0
+six==1.17.0
+sqlparse==0.5.5
+workalendar==17.0.0
