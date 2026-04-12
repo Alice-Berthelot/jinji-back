@@ -16,7 +16,7 @@ Bienvenue dans le back-end de **Jinji**, l'application web de gestion des congé
 
 ## Liens utiles
 
-- **Front-end (Next.js + Tailwind) :** [Lien vers le repo front](https://github.com/tonrepo/jinji-front)
+- **Front-end (Next.js + Tailwind) :** [Lien vers le repo front](https://github.com/Alice-Berthelot/jinji-front)
 
 ---
 
